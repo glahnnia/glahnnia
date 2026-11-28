@@ -22,6 +22,10 @@ My work combines public health expertise with Python, applied AI, data analysis,
 
 ## Featured Work
 
+### [Northstar Digital Care Hub](https://github.com/glahnnia/northstar-digital-care-hub)
+A Python, Streamlit, and SQLite healthcare operations prototype featuring referral coordination, workforce capacity analytics, explainable assignment recommendations, escalation management, and auditable workflow engines. Built around 3,000 synthetic referrals and a 35-table relational database, with 109 passing automated tests.
+
+
 ### [AI Workforce Learning & Proficiency Framework](https://github.com/glahnnia/ai-workforce-proficiency-framework)
 A Python and Streamlit application featuring a 24-question AI competency assessment, role-specific proficiency scoring, personalized learning pathways, and interactive workforce analytics using 1,500 synthetic employee records across eight departments and six employee roles.
 
